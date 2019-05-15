@@ -16,9 +16,13 @@
 混淆（obfs）：自己设定（如不设定，默认为 plain）
 
 客户端下载：
+
 [Windows](https://github.com/shadowsocksrr/shadowsocksr-csharp/releases) / [OS X](https://github.com/shadowsocks/shadowsocks-iOS/wiki/Shadowsocks-for-OSX-Help)
+
 [Linux](https://github.com/librehat/shadowsocks-qt5)
+
 [Android](https://github.com/shadowsocks/shadowsocks-android) / [iOS](https://github.com/shadowsocks/shadowsocks-iOS/wiki/Help)
+
 [OpenWRT](https://github.com/shadowsocks/openwrt-shadowsocks)
 
 使用方法：
